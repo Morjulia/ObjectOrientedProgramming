@@ -1,0 +1,10 @@
+﻿################################################################################
+# Данный GITIGNORE-файл был автоматически создан Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/src/ObjectOrientedPractics/.vs/OOP
+/src/ObjectOrientedPractics/bin/Debug
+/src/ObjectOrientedPractics/obj
+/src/ObjectOrientedPractics/Properties
+/src/ObjectOrientedPractics/App.config
